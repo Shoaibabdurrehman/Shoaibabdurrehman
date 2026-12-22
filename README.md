@@ -12,7 +12,7 @@ Built with React, TypeScript, Vite, Recharts, and shadcn/ui.
 
 ### [Family Arena](https://github.com/Shoaibabdurrehman/family-arena)
 
-An Abu Dhabi University Game Day AI competition project: a collaborative two-team family tournament web app with five mini-games, a live leaderboard, English/Arabic support, and an optional Gemini-powered AI referee. Built with Shoaib and team using React, Vite, and Tailwind CSS.
+Built by Shoaib and team for Abu Dhabi University's 6th Annual College of Engineering STEM Programming with AI Competition: a collaborative two-team family tournament web app with five mini-games, a live leaderboard, English/Arabic support, and an optional Gemini-powered AI referee, using React, Vite, and Tailwind CSS. Certificate of Participation included in the repository.
 
 ## What I'm focused on
 
